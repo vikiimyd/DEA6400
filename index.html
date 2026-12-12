@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Fool's Post · DEA 6400 submission</title>
+<title>The Fool's Post · DEA 6400 · Viki Ding</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -107,6 +107,26 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 #lb p{color:#e6eaf4;max-width:900px;text-align:center;margin:12px 0 0;font-size:15px}
 #lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:24px;cursor:pointer}
 #lbX{top:10px;right:12px}#lbP{left:10px;top:50%}#lbN{right:10px;top:50%}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:980px){.steps,.steps.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps,.steps.c3{grid-template-columns:minmax(0,1fr)}}
+.steps li{margin:0}
+.steps img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:10px;cursor:zoom-in;background:var(--card);border:1px solid var(--line)}
+.steps.ui img{aspect-ratio:1440/860}
+.steps p{margin:8px 0 0;font-size:15px;line-height:1.45;display:flex;gap:10px;align-items:baseline}
+.steps p b{flex:none;font-family:Amarante,serif;font-weight:400;font-size:22px;color:var(--blue);min-width:1.3em;line-height:1}
+.stage{display:flex;gap:10px;align-items:baseline;margin:30px 0 12px}
+.stage b{font-family:Amarante,serif;font-weight:400;font-size:20px}
+.stage span{color:var(--soft);font-size:15px}
+.figs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:20px;align-items:start}
+@media(max-width:800px){.figs{grid-template-columns:minmax(0,1fr)}}
+.figs figure{margin:0}.figs img{width:100%;height:auto;display:block;border-radius:10px;cursor:zoom-in;border:1px solid var(--line);background:#fff}
+.figs figcaption{color:var(--soft);font-size:14px;margin-top:6px}
+.midband .wrap{grid-template-columns:minmax(0,1fr) !important}
+.midband .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:18px 0 22px}
+.midband .cols p{margin:0;font-size:16.5px}
+@media(max-width:760px){.midband .cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -114,30 +134,30 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <b>DEA 6400 · Viki Ding</b>
 <a href="#fools-post">Final: The Fool's Post</a>
 <a href="#pictorial">Pictorial</a>
-<a href="#animarcana">Midterm: ANIMARCANA</a>
-<a href="#arcana-village">Midterm: Arcana Village</a>
-<a href="#files">Download files</a>
+<a href="#animarcana">Midterm 1: ANIMARCANA</a>
+<a href="#arcana-village">Midterm 2: Arcana Village</a>
+<a href="#files">Downloads</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
 <div>
 <div class="by">Viki Ding · DEA 6400 · Cornell University · December 2026</div>
 <h1>The Fool's Post</h1>
-<p class="lede">Designing slowness into AI tarot. This page holds my final project and the two midterm projects that led to it: walkthrough videos, the pictorial, photos, playable versions and every file to download.</p>
+<p class="lede">Designing slowness into AI tarot. My final project and the two midterm web prototypes that led to it. For each one: a walkthrough video, how you interact with it step by step, and a version you can try.</p>
 <div class="btns">
 <a class="btn main" href="#fools-post">Watch the final walkthrough</a>
-<a class="btn" href="https://claude.ai/artifact/6TJseR5DtaCsKSwdVYdDwc" target="_blank" rel="noopener">Play the screen</a>
+<a class="btn" href="https://claude.ai/artifact/6TJseR5DtaCsKSwdVYdDwc" target="_blank" rel="noopener">Try the screen</a>
 <a class="btn" href="#pictorial">Read the pictorial</a>
-<a class="btn" href="#files">Download files</a>
+<a class="btn" href="#files">Downloads</a>
 </div>
 </div>
-<img src="img/hero.jpg" width="2000" height="1333" alt="The Fool's Post: a pale blue machine with a screen showing the post office, a keyboard, a card shrine, a printer, a post slot, the spirits' house and a letter box">
+<img src="img/hero.jpg" width="2000" height="1333" alt="The Fool's Post: a pale blue machine with a screen, a keyboard, a card shrine, a printer, a post slot, the spirits' house and a letter box">
 </div></header>
 
 <div class="how"><div class="wrap">
 <div><b>Videos play here</b><p>Every walkthrough plays on this page. The final video has chapters, so you can jump to any step.</p></div>
-<div><b>Playable versions</b><p>The Fool's Post screen runs in your browser, no password. ANIMARCANA and Arcana Village are live websites: the password is in my email. Their server sleeps when idle, so the first load can take about a minute.</p></div>
-<div><b>Full-quality files</b><p>Zip files of every video, the PDFs and the full-resolution photos download straight from this page. See <a href="#files">Download files</a>.</p></div>
+<div><b>Try it yourself</b><p>The Fool's Post screen runs in your browser, no password. ANIMARCANA and Arcana Village are live websites: the password is in my email. Their server sleeps when idle, so the first load can take about a minute.</p></div>
+<div><b>Downloads</b><p>Zip files of the videos, the pictorial PDF, photos and the three tarot decks. See <a href="#files">Downloads</a>.</p></div>
 </div></div>
 
 <main>
@@ -146,28 +166,34 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <h2>The Fool's Post: a slow letter to the spirits</h2>
 <div class="intro">
 <div>
-<p>I write a letter on a typewriter-style keyboard to one of twenty-one tarot card spirits. The Fool, card 0, is the messenger: they carry my letter down the road on the screen, and the spirit's reply prints on paper five hours to three days later. Meanwhile the Fool sends greetings and postcards and meets trouble on the road.</p>
-<p>The project starts from tarot ritual in an AI context, where people ask many questions fast and AI reads the cards instantly and endlessly. It explores two dimensions, the tone of a reading and its speed, and a third question, attachment: do scarce, slow answers make the relationship more sincere, and can waiting turn anxiety into reflection?</p>
+<p>I write a letter on the machine's keyboard to one of twenty-one tarot card spirits. The Fool, card 0, is the messenger: they carry my letter down the road on the screen, and the spirit's reply prints on paper five hours to three days later. Meanwhile the Fool sends greetings and postcards and meets trouble on the road.</p>
+<p>The project starts from tarot ritual in an AI context, where AI reads the cards instantly and endlessly. It explores two dimensions, the tone of a reading and its speed, and a third question, attachment: can a slow, scarce answer turn anxiety into reflection?</p>
 </div>
 <div>
-<p><b>The machine.</b> Raspberry Pi 5 with a touch screen, an Arduino Uno R4 Minima, an NFC card reader in the card shrine, a thermal printer, an infrared beam in the post slot, a built-in keyboard and a 3D-printed shell in frosted blue. The 22 spirit cards live in the spirits' house; kept replies go in the letter box.</p>
+<p><b>The machine.</b> Raspberry Pi 5 with a touch screen, an Arduino Uno R4 Minima, an NFC card reader in the card shrine, a thermal printer, an infrared beam in the post slot, a built-in keyboard and a 3D-printed shell in frosted blue. The 22 spirit cards live in the spirits' house.</p>
 </div>
 </div>
 
 <div class="player">
 <div>
 <video id="fpv" controls preload="metadata" playsinline poster="v/fools-post-poster.jpg" width="1600" height="900"><source src="v/fools-post-walkthrough.mp4" type="video/mp4"></video>
-<div class="vcap">Walkthrough of the working machine, 2:57, with sound, full HD. Filmed on 29 October 2026. The wait is cut short for the video; on the real machine a reply takes five hours to three days.</div>
+<div class="vcap">Walkthrough of the working machine, 2:57, with sound. Filmed on 29 October 2026. The wait is cut short for the video; on the real machine a reply takes five hours to three days.</div>
 </div>
 <ol class="chap" id="chap" aria-label="Chapters"></ol>
 </div>
+
+<div class="sub"><h3>How you interact</h3><p>Twelve steps, from the video. Click a picture to see it larger.</p></div>
+<ol class="steps" id="s-fp"></ol>
+
+<div class="sub"><h3>Key screens</h3><p>What the screen shows at each stage.</p></div>
+<ol class="steps" id="s-fs"></ol>
 
 <div class="play">
 <div><h3>Try the screen in your browser</h3><p>A browser copy of the game that runs on the machine's Raspberry Pi: write a letter, pick three cards, watch the Fool walk to the village. A demo box lets you skip days, change the weather, send the Fool on a trip or start a Crow Bandit fight.<span class="note">No password. The physical parts (card reader, printer, post slot) are simulated with buttons.</span></p></div>
 <a class="btn main" href="https://claude.ai/artifact/6TJseR5DtaCsKSwdVYdDwc" target="_blank" rel="noopener">Open the Fool's Post screen</a>
 </div>
 
-<div class="sub"><h3>On the screen</h3><p>Two screen recordings from the game.</p></div>
+<div class="sub"><h3>While you wait</h3><p>Two screen recordings of what can happen on the road.</p></div>
 <div class="two">
 <figure style="margin:0"><video controls preload="none" playsinline poster="v/trip-poster.jpg" width="1280" height="720"><source src="v/fools-post-trip-demo-screen.mp4" type="video/mp4"></video><figcaption class="vcap">A trip of their own (0:46). The Fool leaves for the Lighthouse, sends a postcard, and comes home with three stamps.</figcaption></figure>
 <figure style="margin:0"><video controls preload="none" playsinline poster="v/crow-poster.jpg" width="1280" height="720"><source src="v/crow-fight-screen.mp4" type="video/mp4"></video><figcaption class="vcap">The Crow Bandit (0:54). On the road a crow can rob the Fool; I step in with four spells, or the letter is lost.</figcaption></figure>
@@ -175,38 +201,37 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 
 <div class="sub" id="pictorial"><h3>Final pictorial</h3><p>Six pages, DIS pictorial format. Click a page to read it full size.</p><div class="sbtn"><button type="button" data-s="pstrip" data-d="-1" aria-label="Previous page">‹</button><button type="button" data-s="pstrip" data-d="1" aria-label="Next page">›</button></div></div>
 <div class="strip" id="pstrip"></div>
-
-<div class="sub"><h3>Studio photos</h3><p>31 photos of the finished machine, 6 December 2026.</p></div>
-<div class="grid" id="studio"></div>
-
-<div class="sub"><h3>In use and making of</h3><p>Stills from the prototype videos and the build.</p></div>
-<div class="grid big" id="making"></div>
 </div></section>
 
 <div class="midband"><div class="wrap">
 <div>
 <div class="kicker">Midterm</div>
-<h2>Two screen prototypes before the machine</h2>
-<p style="margin-top:14px;font-size:17.5px">The Fool's Post grew out of two web prototypes with the same 22 tarot spirits. In ANIMARCANA, AI spirits read the same three cards for my question in different tones. In Arcana Village the roles turn: the spirits bring me their questions and I read for them. Both answered instantly on a screen; the Fool's Post makes the conversation slow and physical.</p>
+<h2>Two web prototypes before the machine</h2>
+<div class="cols">
+<p><b>Project 1, ANIMARCANA.</b> AI reads for me, in different tones. Spirits read the same three cards for my question, and I compare how each voice makes me feel.</p>
+<p><b>Project 2, Arcana Village.</b> The roles turn: the spirits bring me their questions and I read for them. Both projects answer instantly on a screen; the Fool's Post makes the conversation slow and physical.</p>
 </div>
-<img src="mi/00-the-22-spirits.jpg" width="1600" height="601" alt="The 22 Major Arcana spirits drawn in one pastel style" data-g="spirits" data-c="The 22 Major Arcana spirits, drawn in Midjourney in one style. The same cast lives in all three projects." style="cursor:zoom-in">
+<div class="btns"><a class="btn main" href="https://www.figma.com/design/nMtMbkJz9p7p2Xqmk9WrtH/Mid-term-Documentation?node-id=62-2" target="_blank" rel="noopener">Open the midterm documentation (Figma)</a></div>
+</div>
 </div></div>
 
 <section id="animarcana"><div class="wrap">
 <div class="kicker">Midterm · Project 1</div>
 <h2>ANIMARCANA: AI reads for me, in different tones</h2>
 <div class="intro">
-<div><p>A tarot web app built on the deck-opening ritual: the first card drawn from the 22 Major Arcana becomes the deck's spirit. I ask a question, draw three cards, and choose two or more spirits to read the same cards. They agree on the meaning and differ only in tone, yet the tone changes how I feel: after the Fool I want to keep going; after the Devil I doubt why I am doing it.</p></div>
+<div><p>A tarot web app built on the deck-opening ritual: the first card drawn from the 22 Major Arcana becomes the deck's spirit. I ask a question, turn three cards, write my own first impression, and then the spirit reads. Other spirits can read the same cards. They agree on the meaning and differ in tone, yet the tone changes how I feel.</p></div>
 <div><p><b>Explores:</b> tone. One AI simulates different spirit personalities, so I can test how an AI's voice shapes the asker's state of mind.</p></div>
 </div>
 <div class="player">
 <div>
 <video controls preload="metadata" playsinline poster="v/animarcana-poster.jpg" width="1440" height="960"><source src="v/animarcana-walkthrough.mp4" type="video/mp4"></video>
-<div class="vcap">Walkthrough, 3:58, silent with captions. Recorded on the live site on 11 December 2026 with real AI replies: choose a deck, meet the spirit, ask, draw three cards, then the Sun and the Devil read the same cards.</div>
+<div class="vcap">Walkthrough, 3:58, silent with captions. Recorded on the live site on 11 December 2026 with real AI replies.</div>
 </div>
-<div class="play" style="margin:0;grid-template-columns:minmax(0,1fr)"><div><h3>Play ANIMARCANA</h3><p>The live website. Any username works; the password is in my email.<span class="note">The first load can take about a minute while the server wakes.</span></p></div><a class="btn main" href="https://animarcana.onrender.com" target="_blank" rel="noopener">Open ANIMARCANA</a></div>
+<div class="play" style="margin:0;grid-template-columns:minmax(0,1fr)"><div><h3>Try ANIMARCANA</h3><p>The live website. Any username works; the password is in my email.<span class="note">The first load can take about a minute while the server wakes.</span></p></div><a class="btn main" href="https://animarcana.onrender.com" target="_blank" rel="noopener">Open ANIMARCANA</a></div>
 </div>
-<div class="sub"><h3>The three decks</h3><p>Three 78-card decks made in Midjourney. A deck changes only the art; the spirits' voices stay the same. Click a card to see it full size.</p></div>
+<div class="sub"><h3>How you interact</h3><p>Nine steps, from the walkthrough.</p></div>
+<ol class="steps c3 ui" id="s-an"></ol>
+<div class="sub"><h3>The three decks</h3><p>Three 78-card decks I made in Midjourney. A deck changes only the art; the spirits' voices stay the same. Click a card to see it full size.</p></div>
 <div class="tabs" role="tablist" aria-label="Decks" id="dtabs"></div>
 <p class="dnote" id="dnote"></p>
 <div class="cards" id="deck"></div>
@@ -217,26 +242,29 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <div class="kicker">Midterm · Project 2</div>
 <h2>Arcana Village: I read for them</h2>
 <div class="intro">
-<div><p>What if it were my turn to decide their fate? The card spirits, out of work since humans turned to AI, live in a pale blue web village and bring me their life questions. Every reading starts with a ritual: lay the cloth, light the candle, pick the cards. I write the reading in my own words, and each spirit decides alone. Each spirit remembers my readings; they colour its mood, what it says next, and what its children say.</p></div>
+<div><p>What if it were my turn to decide their fate? The card spirits, out of work since people turned to AI, live in a pastel web village and bring me their life questions. Every reading starts with a ritual: lay the cloth, light the candle, pick the cards. I write the reading in my own words, and each spirit decides alone. The spirits remember what I said, and it changes their mood and what they say next.</p></div>
 <div><p><b>Explores:</b> attachment, and how what I say shapes an AI. Its four relations became the Fool's Post design rules: I need it, it needs me, it refuses me, it makes mistakes.</p></div>
 </div>
 <div class="player">
 <div>
 <video controls preload="metadata" playsinline poster="v/village-poster.jpg" width="1296" height="864"><source src="v/arcana-village-walkthrough.mp4" type="video/mp4"></video>
-<div class="vcap">Walkthrough, 7:32, silent with captions. Recorded on the live site on 11 December 2026 with real AI replies; village days run at test speed. Arrival, a first reading, the Fool's question, two spirits become friends, the Star, careless words hurt the Empress, the Chronicle, my room.</div>
+<div class="vcap">Walkthrough, 7:32, silent with captions. Recorded on the live site on 11 December 2026 with real AI replies; village days run at test speed.</div>
 </div>
-<div class="play" style="margin:0;grid-template-columns:minmax(0,1fr)"><div><h3>Play Arcana Village</h3><p>The live website, same password as ANIMARCANA.<span class="note">The first load can take about a minute while the server wakes.</span></p></div><a class="btn main" href="https://animarcana.onrender.com/village" target="_blank" rel="noopener">Open Arcana Village</a></div>
+<div class="play" style="margin:0;grid-template-columns:minmax(0,1fr)"><div><h3>Try Arcana Village</h3><p>The live website, same password as ANIMARCANA.<span class="note">The first load can take about a minute while the server wakes.</span></p></div><a class="btn main" href="https://animarcana.onrender.com/village" target="_blank" rel="noopener">Open Arcana Village</a></div>
 </div>
-<div class="sub"><h3>The village and the midterm board</h3></div>
-<div class="grid big" id="village"></div>
-<div class="sub"><h3>Midterm documentation</h3><p>Five pages. Click a page to read it full size.</p><div class="sbtn"><button type="button" data-s="mstrip" data-d="-1" aria-label="Previous page">‹</button><button type="button" data-s="mstrip" data-d="1" aria-label="Next page">›</button></div></div>
-<div class="strip" id="mstrip"></div>
+<div class="sub"><h3>How you interact</h3><p>Twelve steps, from the walkthrough.</p></div>
+<ol class="steps ui" id="s-av"></ol>
+<div class="sub"><h3>The spirits and the rules</h3></div>
+<div class="figs">
+<figure><img src="mi/00-the-22-spirits.jpg" width="1600" height="601" loading="lazy" alt="The 22 Major Arcana spirits drawn in one pastel style" data-g="avx" data-i="0"><figcaption>The 22 spirits, drawn in Midjourney for Arcana Village. The same spirits later moved into the Fool's Post.</figcaption></figure>
+<figure><img src="mi/22-game-logic-diagram.jpg" width="1600" height="1478" loading="lazy" alt="Diagram of the Arcana Village game logic" data-g="avx" data-i="1"><figcaption>The game logic: arrival, readings, the lantern, consequences, relationships, day 22.</figcaption></figure>
+</div>
 </div></section>
 
 <section id="files"><div class="wrap">
-<div class="kicker">Download files</div>
-<h2>Everything, full quality</h2>
-<p style="margin-top:14px;max-width:44em">Seven zip files. Click a button to download one; no sign-in needed.</p>
+<div class="kicker">Downloads</div>
+<h2>Full-quality files</h2>
+<p style="margin-top:14px;max-width:44em">Click a button to download a zip; no sign-in needed. The three ANIMARCANA decks download from the deck viewer above.</p>
 <div class="files" id="zips"></div>
 </div></section>
 </main>
@@ -244,25 +272,29 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <footer><div class="wrap"><b>The Fool's Post</b><span>Viki Ding · DEA 6400 · Cornell University · December 2026</span></div></footer>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button id="lbX" type="button" aria-label="Close">×</button><button id="lbP" type="button" aria-label="Previous">‹</button><img id="lbI" alt=""><p id="lbC"></p><button id="lbN" type="button" aria-label="Next">›</button></div>
-
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CH=[["","The Fool's Post",3.7],["01","The Fool waits at the window",7.4],["02","Touch the glass to wake them",13],["03","Put in the spirit's card",19.5],["04","Write the letter",32.3],["05","Shuffle, draw three cards",48.2],["06","Seal it with a stamp",62.1],["07","The letter prints",73.7],["08","Tear it off",85.8],["09","Post it; the Fool sets off",94.5],["10","The long road to the village",108],["11","The Fool comes home",125.6],["12","The reply prints",133.1],["13","Tear off and read the reply",150],["14","Keep it in the letter box",160.8]];
+const CH=[["","The Fool's Post",3.7],["01","The Fool waits at the window",7.4],["02","Touch the glass to wake them",13],["03","Put in the spirit's card",19.5],["04","Write the letter",32.3],["05","Shuffle, draw three cards",48.2],["06","Seal it with a stamp",62.1],["07","The letter prints",73.7],["08","Tear it off",85.8],["09","Post it; the Fool sets off",94.5],["10","The long road to the village",108],["11","The Fool comes home",125.6],["12","The reply prints",133.1],["13","Tear off and read the reply",150],["14","Keep it at the back",160.8]];
 const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 const v=document.getElementById('fpv'),ol=document.getElementById('chap');
 ol.innerHTML=CH.map((c,i)=>`<li><button type="button" data-i="${i}"><span>${c[0]||'·'}</span>${esc(c[1])}<small>${fmt(c[2])}</small></button></li>`).join('');
 ol.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;v.currentTime=CH[b.dataset.i][2]+0.2;v.play().catch(()=>{})});
 v.addEventListener('timeupdate',()=>{let k=0;CH.forEach((c,i)=>{if(v.currentTime>=c[2])k=i});ol.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===k))});
 
-const PIC=[1,2,3,4,5,6].map(n=>[`p/pictorial-${n}.jpg`,`Page ${n}`+["",": title, abstract and the machine",": introduction and design process 1, three steps",": design process 2, a printer dressed as a card",": final design, a letter's journey",": stamps, trips and slips",": discussion and references"][n]]);
-const DOC=[1,2,3,4,5].map(n=>[`mt/doc-${n}.jpg`,`Midterm documentation, page ${n}`]);
-const STU=["DSC06391","DSC06394","DSC06395","DSC06397","DSC06400","DSC06402","DSC06404","DSC06405","DSC06406","DSC06407","DSC06408","DSC06409","DSC06412","DSC06415","DSC06416","DSC06418","DSC06422","DSC06424","DSC06427","DSC06429","DSC06430","DSC06431","DSC06433","DSC06434","DSC06438","DSC06439","DSC06440","DSC06441","DSC06442","DSC06444","DSC06445"].map(n=>[`ph/${n}.jpg`,`Studio photo ${n}`]);
-const MK=[["mach-01-the-fools-post-on-the-desk","The Fool's Post on the desk"],["mach-01-tap-the-glass","Touch the glass to wake the Fool"],["mach-02-typing-the-letter","Typing the letter"],["mach-03-letter-printing","The letter prints"],["mach-04-printed-letter-in-hand","The printed letter, with its three cards"],["mach-05-the-fool-on-the-road","The Fool on the road"],["mach-06-reading-the-reply","Reading the reply"],["mach-07-kept-letters-in-back-window","Kept letters show through the back window"],["mach-02-spirits-house-and-letter-box","The spirits' house and the letter box"],["mach-03-post-office-with-spirits-house","The post office with the spirits' house"],["mach-05-card-shrine-and-shop-sign","Card shrine and shop sign"],["mach-06-screen-window-close-up","The screen window, close up"],["mach-07-spirits-house-fool-at-the-window","The Fool at the window"],["mach-04-portrait-desk-lamp","By the desk lamp"],["maki-01-fitting-panels","Making of: fitting the printed panels"],["maki-02-heat-set-inserts","Making of: heat-set inserts with the soldering iron"],["maki-03-nfc-card-reader-test","Making of: testing the NFC card reader"],["maki-04-inside-pi-and-arduino","Making of: inside, the Pi and the Arduino"],["maki-05-faint-print-test-strip","Making of: a faint print test strip"],["maki-06-wiring-diagram","Making of: wiring diagram"],["maki-07-printed-parts-by-plate","Making of: printed parts by plate"],["maki-08-22-spirit-cards","Making of: the 22 printed spirit cards"]].map(([f,c])=>[`mk/${f}.jpg`,c]);
-const VI=[["22-game-logic-diagram","The complete game logic: arrival, readings, the lantern, consequences, relationships, day 22."],["06-village-midjourney-options","Finding the village's look in Midjourney: the same houses recoloured into a soft pale blue palette."],["08-ritual-cloth-candle","Every reading starts by laying the cloth and lighting the candle. There is no skip."],["09-ritual-card-fan","The deck fans out and I pick each card myself."],["10-spirits-ask-you","Justice and the Star ask me: \"Should we become friends?\""],["11-your-reading","I write the reading in my own words, with no card-meaning lookup."],["12-they-decide","Each spirit decides alone, and may refuse."],["20-chronicle","The Chronicle records what happened while I was away."],["13-board-ritual","Board, Ritual: their cards in the centre, mine turned over one at a time."],["14-board-failure","Board, Failure: harsh readings pile up as hurt. Two deaths close the gate for good."],["15-board-dependency","Board, Dependency: the Star used to read my fate. Now it asks, \"What if I don't know?\""],["16-board-surprise-sloppy","Board, Surprise: after a quick, generic reading, Justice said no: \"Your reading felt sloppy, not trustworthy.\""],["17-board-error-i-waited","Board, Error: I closed the tab three times; the Fool's memory logged \"I waited.\" three times."],["18-board-unlock","Board, Unlock: village life wakes the spirits, and the faded village gains colour as relationships grow."],["19-room-gifts","Spirits I have not hurt leave gifts while I am away."],["21-child-reads-for-you","Justice and the Star had a child, Wren. When Wren read for me, it opened with my own words to its parents."],["23-skin-to-skin-fools-post","From screen to object: the Fool's Post concept chosen on the midterm board, which became the final project."]].map(([f,c])=>[`mi/${f}.jpg`,c]);
-const G={pic:PIC,doc:DOC,stu:STU,mk:MK,vi:VI,spirits:[["mi/00-the-22-spirits.jpg","The 22 Major Arcana spirits, drawn in Midjourney in one style. The same cast lives in all three projects."]]};
-const strip=(id,g)=>document.getElementById(id).innerHTML=G[g].map((x,i)=>`<figure><img src="${x[0]}" loading="lazy" alt="${esc(x[1])}" data-g="${g}" data-i="${i}"><figcaption>${esc(x[1])}</figcaption></figure>`).join('');
-const grid=(id,g,cap)=>document.getElementById(id).innerHTML=G[g].map((x,i)=>`<figure><img src="${x[0]}" loading="lazy" alt="${esc(x[1])}" data-g="${g}" data-i="${i}">${cap?`<figcaption>${esc(x[1])}</figcaption>`:''}</figure>`).join('');
+const S={
+fp:["Touch the glass to wake the Fool.","Choose a spirit and put its card in the shrine. The card reader tells the machine who you are writing to.","Type the letter on the built-in keyboard.","Shuffle on the touch screen, then draw three of the 78 cards.","Seal it. The letter prints; tear it off.","The printed letter: your question and your three cards.","Fold it and drop it in the POST slot. The Fool sets off.","The Fool walks the long road on the screen. Days pass.","The Fool comes home with a reply.","The reply prints. Tear it off.","Read the spirit's reply.","Keep it. Every letter stays with you."],
+fs:["The Fool at the window: “Got a letter for someone?”","Write the letter. It goes to the spirit whose card is in the shrine.","Give three numbers from 1 to 78, or tap a card.","Three cards; one may come up reversed.","Seal it. After this you can't change a word.","Out delivering: the road, day by day.","The letter reaches the spirit's house.","The spirit wrote back. The reply is printing."],
+an:["Choose the deck that draws you in: Veil, Ash or Hearth.","Draw your spirit. The first card becomes the voice that reads for you.","Ask one question.","Turn the three cards over yourself.","Before any spirit speaks, write your first impression and how sure you are.","The spirit reads the three cards. Here, the Sun.","Rate how true and how clear the reading felt.","Ask another spirit to read the same cards.","What changed: your first impression beside each spirit's reading."],
+av:["Arrival. The Fool tells why nobody visits the spirits any more.","Choose a house without knowing who lives there.","The village's first reading: lay the cloth, light the candle, shuffle, choose.","Turn the card and say what you see, in your own words.","A housemate behind its door. It remembers what you said.","Ask it to read for you. It can say no.","Now they ask you. The Fool: “Why does nobody ask me to stay?”","Their cards in the centre; you draw yours by hand and write the reading.","The Fool decides for itself.","Two spirits ask together: should we become friends? Each decides alone.","Careless words: the Empress is hurt and draws its curtains again.","The Chronicle: life goes on while you are away."]};
+const G={};
+const DIR={fp:'ui/fp',fs:'ui/fs',an:'ui/an',av:'ui/av'};
+Object.keys(S).forEach(k=>{G[k]=S[k].map((c,i)=>[`${DIR[k]}/${String(i+1).padStart(2,'0')}.jpg`,`${i+1}. ${c}`]);
+document.getElementById('s-'+k).innerHTML=S[k].map((c,i)=>`<li><img src="${G[k][i][0]}" loading="lazy" alt="${esc(c)}" data-g="${k}" data-i="${i}"><p><b>${i+1}</b><span>${esc(c)}</span></p></li>`).join('')});
+G.avx=[["mi/00-the-22-spirits.jpg","The 22 spirits, drawn in Midjourney for Arcana Village. The same spirits later moved into the Fool's Post."],["mi/22-game-logic-diagram.jpg","The game logic: arrival, readings, the lantern, consequences, relationships, day 22."]];
+G.pic=[1,2,3,4,5,6].map(n=>[`p/pictorial-${n}.jpg`,`Page ${n}`+["",": title, abstract and the machine",": introduction and design process 1, three steps",": design process 2, a printer dressed as a card",": final design, a letter's journey",": stamps, trips and slips",": discussion and references"][n]]);
+document.getElementById('pstrip').innerHTML=G.pic.map((x,i)=>`<figure><img src="${x[0]}" loading="lazy" alt="${esc(x[1])}" data-g="pic" data-i="${i}"><figcaption>${esc(x[1])}</figcaption></figure>`).join('');
+document.querySelectorAll('.sbtn button').forEach(b=>b.addEventListener('click',()=>{const s=document.getElementById(b.dataset.s);s.scrollBy({left:(s.firstElementChild.getBoundingClientRect().width+16)*Number(b.dataset.d),behavior:'smooth'})}));
 
 const MAJ=["the-fool","the-magician","the-high-priestess","the-empress","the-emperor","the-hierophant","the-lovers","the-chariot","strength","the-hermit","wheel-of-fortune","justice","the-hanged-man","death","temperance","the-devil","the-tower","the-star","the-moon","the-sun","judgement","the-world"];
 const RK=["ace","two","three","four","five","six","seven","eight","nine","ten","page","knight","queen","king"];
@@ -275,14 +307,12 @@ const dtabs=document.getElementById('dtabs'),dgrid=document.getElementById('deck
 dtabs.innerHTML=DECKS.map(d=>`<button type="button" role="tab" data-d="${d[0]}">${d[1]}</button>`).join('');
 const drawDeck=()=>{const D=DECKS.find(d=>d[0]===dk);dtabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.d===dk));document.getElementById('dnote').textContent=D[1]+' · '+D[3];
 dgrid.innerHTML=G[dk].slice(0,all?78:22).map((x,i)=>`<figure><img src="${x[2]}" loading="lazy" alt="${esc(D[1]+' deck: '+x[1])}" data-g="${dk}" data-i="${i}" width="300" height="450"><figcaption>${esc(x[1])}</figcaption></figure>`).join('');
-dmore.textContent=all?'Show the 22 Major Arcana only':'Show all 78 cards';const z=document.getElementById('dzip');if(z){z.href=`zips/ANIMARCANA-deck-${D[1]}.zip`;z.textContent=`Download the ${D[1]} deck (zip)`}};
+dmore.textContent=all?'Show the 22 Major Arcana only':'Show all 78 cards';const z=document.getElementById('dzip');z.href=`zips/ANIMARCANA-deck-${D[1]}.zip`;z.textContent=`Download the ${D[1]} deck (zip)`};
 dtabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dk=b.dataset.d;drawDeck()});
 dmore.addEventListener('click',()=>{all=!all;drawDeck()});
 drawDeck();
-strip('pstrip','pic');strip('mstrip','doc');grid('studio','stu',false);grid('making','mk',true);grid('village','vi',true);
-document.querySelectorAll('.sbtn button').forEach(b=>b.addEventListener('click',()=>{const s=document.getElementById(b.dataset.s);s.scrollBy({left:(s.firstElementChild.getBoundingClientRect().width+16)*Number(b.dataset.d),behavior:'smooth'})}));
 
-const ZIP=[["Final · The Fool's Post · videos and pictorial","Final-The-Fools-Post-videos-and-pictorial","92 MB",["The walkthrough of the machine, 1080p (2:57)","Two screen recordings: the Fool's own trip and the Crow Bandit","fools-post-pictorial.pdf: the six-page final pictorial"]],["Final · The Fool's Post · photos","Final-The-Fools-Post-photos","84 MB",["31 studio photos, 6000 px","The hero photo with the screen filled in","Photos of the machine in use and of the build"]],["Midterm · ANIMARCANA","Midterm-ANIMARCANA","39 MB",["animarcana-walkthrough.mp4 (3:58)","midterm-documentation.pdf (5 pages) and midterm-walkthrough.pdf (40 pages, both projects step by step)","Four spirits reading the same cards, and the full deck"]],["ANIMARCANA · Veil deck","ANIMARCANA-deck-Veil","33 MB",["All 78 cards, full size"]],["ANIMARCANA · Ash deck","ANIMARCANA-deck-Ash","36 MB",["All 78 cards, full size"]],["ANIMARCANA · Hearth deck","ANIMARCANA-deck-Hearth","31 MB",["All 78 cards, full size"]],["Midterm · Arcana Village","Midterm-Arcana-Village","89 MB",["arcana-village-walkthrough.mp4 (7:32)","midterm-documentation.pdf and midterm-walkthrough.pdf","Village animation loops, screens and the midterm board"]]];
+const ZIP=[["Final · The Fool's Post · videos and pictorial", "Final-The-Fools-Post-videos-and-pictorial", "92 MB", ["The walkthrough of the machine, 1080p (2:57)", "Two screen recordings: the Fool's own trip and the Crow Bandit", "fools-post-pictorial.pdf: the six-page final pictorial"]], ["Final · The Fool's Post · photos", "Final-The-Fools-Post-photos", "83 MB", ["31 studio photos of the finished machine, 6000 px", "Stills of the machine in use and of the build"]], ["Midterm · ANIMARCANA", "Midterm-ANIMARCANA", "20 MB", ["animarcana-walkthrough.mp4 (3:58)", "how-you-interact: the nine key screens", "images: the same three cards read by four spirits"]], ["Midterm · Arcana Village", "Midterm-Arcana-Village", "76 MB", ["arcana-village-walkthrough.mp4 (7:32)", "how-you-interact: the twelve key screens", "images: the 22 spirits, the game logic, the midterm boards", "animation-loops: the Fool walking, the home, two spirit actions"]]];
 document.getElementById('zips').innerHTML=ZIP.map(z=>`<div class="file"><h3>${esc(z[0])}</h3><div class="size">${esc(z[1])}.zip · ${esc(z[2])}</div><ul>${z[3].map(l=>`<li>${esc(l)}</li>`).join('')}</ul><a class="btn main" style="margin-top:14px" href="zips/${z[1]}.zip" download>Download zip · ${esc(z[2])}</a></div>`).join('');
 
 const lb=document.getElementById('lb'),li=document.getElementById('lbI'),lc=document.getElementById('lbC');let cg=null,ci=0,last=null;
