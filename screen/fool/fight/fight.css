@@ -1,0 +1,53 @@
+/* The Fool's Post: clearer Crow Bandit fight (add-on, 1 Dec 2026). Soft painted light in the game's pastel palette. */
+.lol .ffx{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.lol .fx{position:absolute;pointer-events:none;transform:translate(-50%,-50%);will-change:transform,opacity}
+.lol .fx.charge{width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,#fff6c8 34%,rgba(238,220,134,.55) 55%,transparent 72%)}
+.lol .fx.bolt{width:58px;height:58px;margin:-29px 0 0 -29px;transform:none;border-radius:50%;background:radial-gradient(circle,#fff 0 22%,#fff6c8 38%,rgba(238,220,134,.7) 56%,transparent 72%);box-shadow:0 0 26px 10px rgba(255,246,200,.75),0 0 60px 20px rgba(238,220,134,.45)}
+.lol .fx.bolt:before{content:"✦";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:52px;line-height:1;color:#fffbe6;text-shadow:0 0 8px #fff}
+.lol .fx.trail{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#fff 0 25%,rgba(255,246,200,.9) 45%,rgba(238,220,134,.3) 65%,transparent 72%)}
+.lol .fx.ring{width:120px;height:120px;border-radius:50%;border:6px solid rgba(255,246,200,.95);box-shadow:0 0 22px rgba(238,220,134,.9),inset 0 0 18px rgba(255,246,200,.7)}
+.lol .fx.flash{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0 20%,rgba(255,246,200,.75) 40%,rgba(238,220,134,.25) 60%,transparent 72%)}
+.lol .fx.mote{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle,#fff 0 30%,rgba(255,246,200,.8) 55%,transparent 72%)}
+.lol .fx.star{width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff6c8;text-shadow:0 0 8px #eedc86,0 0 3px #fff}
+.lol .fx.star:before{content:"✦"}
+.lol .fx.aura{width:300px;height:380px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,246,200,.7),rgba(238,220,134,.35) 45%,transparent 70%)}
+.lol .fx.dim{position:absolute;left:0;top:0;width:100%;height:100%;transform:none;background:radial-gradient(ellipse at 50% 60%,rgba(40,32,80,.15),rgba(40,32,80,.5))}
+.lol .fx.sun{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#fff 0 30%,#fff6c8 45%,rgba(255,214,120,.55) 62%,transparent 72%);box-shadow:0 0 60px 30px rgba(255,236,170,.55)}
+.lol .fx.beam{width:230px;height:560px;transform-origin:50% 0;background:linear-gradient(90deg,transparent,rgba(255,236,170,.55) 22%,rgba(255,255,240,.95) 50%,rgba(255,236,170,.55) 78%,transparent);filter:blur(3px);border-radius:0 0 50% 50%/0 0 22% 22%}
+.lol .fx.drop{width:20px;height:26px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 45% 60%,#fff 0 20%,rgba(191,233,242,.95) 45%,rgba(154,196,236,.4) 68%,transparent 75%)}
+.lol .fx.slash{width:150px;height:14px;border-radius:50%;background:linear-gradient(90deg,transparent,rgba(59,63,110,.9) 25%,#fff 50%,rgba(233,176,220,.95) 70%,transparent);box-shadow:0 0 12px rgba(232,72,92,.7)}
+.lol .fx.slash.big{width:210px;height:18px}
+.lol .fx.glint{width:56px;height:56px;display:flex;align-items:center;justify-content:center;font:700 54px/1 sans-serif;color:#fff;text-shadow:0 0 10px #fff,0 0 20px rgba(232,72,92,.9)}
+.lol .fx.glint:before{content:"✦"}
+.lol .fx.ghost{width:230px;height:230px;background:center/contain no-repeat;filter:brightness(.7) saturate(.6) blur(1px)}
+.lol .fx.dust{width:200px;height:70px;border-radius:50%;background:radial-gradient(ellipse,rgba(251,247,236,.95),rgba(220,210,235,.6) 50%,transparent 70%)}
+.lol .fx.feather{width:12px;height:34px;border-radius:50% 50% 50% 50%/70% 70% 30% 30%;background:linear-gradient(#5a5f94,#3b3f6e)}
+/* the crow rearing back before a peck; flapping while it hovers before a swoop */
+.unit.foe.winding{animation:none}
+.unit.foe.winding video,.unit.foe.winding .crowstill{animation:fflap .16s ease-in-out infinite alternate}
+@keyframes fflap{from{rotate:-5deg;scale:1 1}to{rotate:4deg;scale:1.04 .96}}
+.unit.foe.rear video,.unit.foe.rear .crowstill{filter:brightness(1.1) drop-shadow(0 0 10px rgba(232,72,92,.8)) drop-shadow(0 6px 5px rgba(40,30,70,.35))}
+.unit.foe.fdive{transition:left .3s cubic-bezier(.6,0,.9,.5)}
+.foe .warn{font-size:22px;padding:6px 16px;top:-44px}
+/* bigger numbers that pop */
+.lol .dmg{font-size:42px;-webkit-text-stroke:1.5px #b8405a;paint-order:stroke fill}
+.lol .dmg.big{font-size:62px}
+.lol .dmg.fpop{animation:fpop 1.1s ease-out forwards}
+@keyframes fpop{0%{transform:scale(.3);opacity:0}15%{transform:scale(1.35);opacity:1}30%{transform:scale(1)}100%{transform:scale(1);translate:0 -80px;opacity:0}}
+/* the edge of the screen flushes pink when the Fool is hit */
+.lol.ouch:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:4;box-shadow:inset 0 0 120px 30px rgba(232,72,92,.55);animation:fouch .45s ease-out forwards}
+@keyframes fouch{from{opacity:1}to{opacity:0}}
+.me.shielded .shieldfx{animation:fshield 1s ease-in-out infinite alternate}
+@keyframes fshield{from{box-shadow:0 0 24px rgba(238,220,134,.8),inset 0 0 24px rgba(238,220,134,.5)}to{box-shadow:0 0 44px rgba(255,246,200,1),inset 0 0 40px rgba(238,220,134,.8)}}
+/* the Fool's battle stance (Midjourney clips) */
+.unit.me .bfool{position:absolute;left:50%;bottom:0;width:320px;height:312px;margin-left:-160px;pointer-events:none;opacity:0;transition:opacity .12s;filter:drop-shadow(0 6px 5px rgba(40,30,70,.35))}
+.unit.me .bfool.winter{width:312px;height:310px;margin-left:-156px}.unit.me .bfool.pyjama{width:342px;height:314px;margin-left:-171px}.unit.me .bfool.autumn{width:276px;height:304px;margin-left:-138px}
+.unit.me .bfool video{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.unit.me .bfool video.cur{opacity:1}
+.unit.me .bfool.on{opacity:1}
+.unit.me.bstance>img{visibility:hidden}
+.unit.me.bstance .bfool.broken{display:none}.unit.me.bstance:has(.bfool.broken)>img{visibility:visible}
+.unit.me.walking .bfool{animation:walkbob .3s ease-in-out infinite alternate}
+/* the new bandits: the ones that can't fly run in from the right instead of dropping out of the sky */
+.unit.foe.flyin.runin{animation-name:frunin}
+@keyframes frunin{from{transform:translate(620px,0) scaleX(1);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}

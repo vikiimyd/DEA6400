@@ -1,0 +1,11 @@
+/* the "try the new things" box beside the screen */
+.now.demo h3{margin-bottom:4px}
+.now.demo p{margin:0 0 10px;font-size:13px;line-height:1.45;color:var(--soft)}
+.demo .drow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.demo .drow label{font-size:13px;color:var(--soft);display:flex;gap:6px;align-items:center}
+.demo button{font-size:13px;padding:6px 12px}
+.demo #dmsg{min-height:18px;font-size:13px;color:var(--peri);line-height:1.4}
+/* under the machine's parts, in one band */
+main>.now.demo{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+main>.now.demo h3,main>.now.demo p,main>.now.demo #dmsg{width:100%}
+main>.now.demo .drow{margin-bottom:8px}

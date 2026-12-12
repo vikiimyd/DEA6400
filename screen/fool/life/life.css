@@ -1,0 +1,20 @@
+
+/* the spirits' life line: the tag beside the card, and how age and illness change the spirit's picture */
+#lvTag{position:absolute;left:358px;bottom:132px;z-index:6;max-width:330px;padding:10px 16px 11px;border-radius:16px;
+  background:rgba(251,247,236,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  box-shadow:0 0 0 1.5px var(--line,#6c7099),0 6px 14px rgba(60,60,120,.18);animation:lvIn .5s ease-out;pointer-events:none}
+#lvTag[hidden]{display:none}
+#lvTag b{display:block;font-family:var(--f-title,'Delius Swash Caps',cursive);font-weight:400;font-size:22px;color:var(--peri,#5a68bd);line-height:1.1}
+#lvTag p{margin:3px 0 0;font-family:var(--f-hand,'Gaegu',cursive);font-size:20px;color:var(--ink,#3b3f6e);line-height:1.1}
+#lvTag small{display:block;margin-top:3px;font-family:var(--f-hand,'Gaegu',cursive);font-size:16px;color:var(--soft,#6f7399)}
+#lvTag.ill p{color:#a0566a}
+#lvTag.dead{background:rgba(226,228,238,.85)}
+#lvTag.dead b{color:#6f7399}
+@keyframes lvIn{from{opacity:0;translate:0 8px}}
+html.lv-sprout .cardon img,html.lv-sprout .pstamp img,html.lv-sprout .hf-spirit{scale:.8;transform-origin:50% 100%}
+html.lv-elder .cardon img,html.lv-elder .pstamp img,html.lv-elder .hf-spirit{filter:sepia(.25) saturate(.85)}
+html.lv-ancient .cardon img,html.lv-ancient .pstamp img,html.lv-ancient .hf-spirit{filter:sepia(.45) saturate(.6) brightness(1.05)}
+html.lv-missing .cardon img,html.lv-missing .pstamp img{filter:saturate(.75)}
+html.lv-unwell .cardon img,html.lv-unwell .pstamp img,html.lv-unwell .hf-spirit{filter:saturate(.45) brightness(1.08);rotate:5deg}
+html.lv-grave .cardon img,html.lv-grave .pstamp img,html.lv-grave .hf-spirit{filter:saturate(.15) brightness(1.15) opacity(.8);rotate:10deg}
+html.lv-dead .cardon img,html.lv-dead .pstamp img,html.lv-dead .hf-spirit{filter:grayscale(1) opacity(.45)}

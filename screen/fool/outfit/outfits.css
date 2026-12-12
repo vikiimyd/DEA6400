@@ -1,0 +1,5 @@
+/* 18 Nov outfits add-on: no hat while he naps with his head on his arms */
+#stage.nap #hat,#stage.waking #hat{display:none!important}
+
+/* the coat crow-snatch clips show his whole figure: no fade at the top right */
+.robclip.coat video{-webkit-mask:none;mask:none}

@@ -87,6 +87,11 @@ video{width:100%;height:auto;display:block;border-radius:12px;background:#000}
 .files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
 @media(max-width:760px){.files{grid-template-columns:minmax(0,1fr)}}
 .file{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--card)}
+.allzip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:24px 0 0}
+.allzip h3{margin-bottom:6px}.allzip p{margin:0;color:var(--soft)}
+.allzip #dallmsg{grid-column:1/-1;color:var(--blue);font-weight:700;min-height:0}
+.allzip #dallmsg:empty{display:none}
+@media(max-width:760px){.allzip{grid-template-columns:minmax(0,1fr)}}
 .file h3{font-size:22px;margin-bottom:6px}
 .file .size{color:var(--blue);font-weight:700}
 .file ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
@@ -146,7 +151,7 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <p class="lede">Designing slowness into AI tarot. My final project and the two midterm web prototypes that led to it. For each one: a walkthrough video, how you interact with it step by step, and a version you can try.</p>
 <div class="btns">
 <a class="btn main" href="#fools-post">Watch the final walkthrough</a>
-<a class="btn" href="https://claude.ai/artifact/6TJseR5DtaCsKSwdVYdDwc" target="_blank" rel="noopener">Try the screen</a>
+<a class="btn" href="screen/" target="_blank">Try the screen</a>
 <a class="btn" href="#pictorial">Read the pictorial</a>
 <a class="btn" href="#files">Downloads</a>
 </div>
@@ -189,8 +194,8 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <ol class="steps" id="s-fs"></ol>
 
 <div class="play">
-<div><h3>Try the screen in your browser</h3><p>A browser copy of the game that runs on the machine's Raspberry Pi: write a letter, pick three cards, watch the Fool walk to the village. A demo box lets you skip days, change the weather, send the Fool on a trip or start a Crow Bandit fight.<span class="note">No password. The physical parts (card reader, printer, post slot) are simulated with buttons.</span></p></div>
-<a class="btn main" href="https://claude.ai/artifact/6TJseR5DtaCsKSwdVYdDwc" target="_blank" rel="noopener">Open the Fool's Post screen</a>
+<div><h3>Try the screen in your browser</h3><p>A browser copy of the game that runs on the machine's Raspberry Pi: write a letter, pick three cards, watch the Fool walk to the village. A demo box lets you skip days, change the weather, send the Fool on a trip or start a Crow Bandit fight.<span class="note">It runs on this site: no account and no password. The physical parts (card reader, printer, post slot) are simulated with buttons.</span></p></div>
+<a class="btn main" href="screen/" target="_blank">Open the Fool's Post screen</a>
 </div>
 
 <div class="sub"><h3>While you wait</h3><p>Two screen recordings of what can happen on the road.</p></div>
@@ -264,8 +269,10 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <section id="files"><div class="wrap">
 <div class="kicker">Downloads</div>
 <h2>Full-quality files</h2>
-<p style="margin-top:14px;max-width:44em">Click a button to download a zip; no sign-in needed. The three ANIMARCANA decks download from the deck viewer above.</p>
+<p style="margin-top:14px;max-width:44em">No sign-in needed. Download everything at once, or one zip at a time below.</p>
+<div class="allzip"><div><h3>Download everything</h3><p>All seven zips in one go: the two final zips, the two midterm zips and the three ANIMARCANA decks (371 MB). They arrive one after another in your Downloads folder. If your browser asks whether this site may download several files, press Allow.</p></div><button type="button" class="btn main" id="dall">Download everything · 371 MB</button><p id="dallmsg" role="status"></p></div>
 <div class="files" id="zips"></div>
+<p style="max-width:44em;color:var(--soft)">The three ANIMARCANA decks (Veil, Ash, Hearth) also download one by one from the deck viewer above.</p>
 </div></section>
 </main>
 
@@ -314,6 +321,9 @@ drawDeck();
 
 const ZIP=[["Final · The Fool's Post · videos and pictorial", "Final-The-Fools-Post-videos-and-pictorial", "92 MB", ["The walkthrough of the machine, 1080p (2:57)", "Two screen recordings: the Fool's own trip and the Crow Bandit", "fools-post-pictorial.pdf: the six-page final pictorial"]], ["Final · The Fool's Post · photos", "Final-The-Fools-Post-photos", "83 MB", ["31 studio photos of the finished machine, 6000 px", "Stills of the machine in use and of the build"]], ["Midterm · ANIMARCANA", "Midterm-ANIMARCANA", "20 MB", ["animarcana-walkthrough.mp4 (3:58)", "how-you-interact: the nine key screens", "images: the same three cards read by four spirits"]], ["Midterm · Arcana Village", "Midterm-Arcana-Village", "76 MB", ["arcana-village-walkthrough.mp4 (7:32)", "how-you-interact: the twelve key screens", "images: the 22 spirits, the game logic, the midterm boards", "animation-loops: the Fool walking, the home, two spirit actions"]]];
 document.getElementById('zips').innerHTML=ZIP.map(z=>`<div class="file"><h3>${esc(z[0])}</h3><div class="size">${esc(z[1])}.zip · ${esc(z[2])}</div><ul>${z[3].map(l=>`<li>${esc(l)}</li>`).join('')}</ul><a class="btn main" style="margin-top:14px" href="zips/${z[1]}.zip" download>Download zip · ${esc(z[2])}</a></div>`).join('');
+{const ALL=[...ZIP.map(z=>z[1]),'ANIMARCANA-deck-Veil','ANIMARCANA-deck-Ash','ANIMARCANA-deck-Hearth'],b=document.getElementById('dall'),m=document.getElementById('dallmsg');
+b.addEventListener('click',()=>{b.disabled=true;let k=0;const next=()=>{if(k>=ALL.length){m.textContent=`All ${ALL.length} downloads started. If some are missing, press Allow when the browser asks, or use the buttons below.`;b.disabled=false;return}
+const a=document.createElement('a');a.href=`zips/${ALL[k]}.zip`;a.download=`${ALL[k]}.zip`;document.body.appendChild(a);a.click();a.remove();k++;m.textContent=`Starting download ${k} of ${ALL.length}: ${ALL[k-1]}.zip`;setTimeout(next,1500)};next()})}
 
 const lb=document.getElementById('lb'),li=document.getElementById('lbI'),lc=document.getElementById('lbC');let cg=null,ci=0,last=null;
 const show=()=>{const x=G[cg][ci];li.src=x[0];li.alt=x[1];lc.textContent=x[1];const m=G[cg].length>1;document.getElementById('lbP').style.display=m?'':'none';document.getElementById('lbN').style.display=m?'':'none'};
