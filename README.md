@@ -8,4 +8,4 @@ Website: https://vikiimyd.github.io/DEA6400/
 
 The live ANIMARCANA and Arcana Village sites are password-protected; the password is in my email.
 
-Full-quality files (videos, PDFs, full-resolution photos, the decks) are zip downloads under [Releases](https://github.com/vikiimyd/DEA6400/releases/tag/v1).
+Full-quality files (videos, PDFs, photos, the decks) are zip downloads in the Download files section of the website, also in the `zips/` folder here.
