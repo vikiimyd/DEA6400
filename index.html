@@ -63,6 +63,10 @@ video{width:100%;height:auto;display:block;border-radius:12px;background:#000}
 .play{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:30px 0}
 .play h3{margin-bottom:6px}.play p{margin:0;color:var(--soft)}
 .play .note{display:block;margin-top:6px;font-size:14.5px}
+.embed{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#e9e7f6;margin:18px 0 8px}
+.embed iframe{display:block;width:100%;height:1100px;border:0}
+.embednote{margin:0 0 30px;font-size:14.5px}
+.embednote a{color:var(--blue)}
 @media(max-width:700px){.play{grid-template-columns:minmax(0,1fr)}}
 .sub{margin:40px 0 14px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .sub p{margin:0;color:var(--soft)}
@@ -151,7 +155,7 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <p class="lede">Designing slowness into AI tarot. My final project and the two midterm web prototypes that led to it. For each one: a walkthrough video, how you interact with it step by step, and a version you can try.</p>
 <div class="btns">
 <a class="btn main" href="#fools-post">Watch the final walkthrough</a>
-<a class="btn" href="screen/" target="_blank">Try the screen</a>
+<a class="btn" href="#try-screen">Try the screen</a>
 <a class="btn" href="#pictorial">Read the pictorial</a>
 <a class="btn" href="#files">Downloads</a>
 </div>
@@ -193,10 +197,9 @@ footer b{font-family:Amarante,serif;font-weight:400;font-size:22px;color:#fff}
 <div class="sub"><h3>Key screens</h3><p>What the screen shows at each stage.</p></div>
 <ol class="steps" id="s-fs"></ol>
 
-<div class="play">
-<div><h3>Try the screen in your browser</h3><p>A browser copy of the game that runs on the machine's Raspberry Pi: write a letter, pick three cards, watch the Fool walk to the village. A demo box lets you skip days, change the weather, send the Fool on a trip or start a Crow Bandit fight.<span class="note">It runs on this site: no account and no password. The physical parts (card reader, printer, post slot) are simulated with buttons.</span></p></div>
-<a class="btn main" href="screen/" target="_blank">Open the Fool's Post screen</a>
-</div>
+<div class="sub" id="try-screen"><h3>Try the screen</h3><p>The game that runs on the machine's Raspberry Pi, playable right here: no account, no password. Start on the first page and choose a mode, then follow the Fool. The buttons under the screen stand in for the card reader and the POST slot, and the printed slips appear below them. The list on the right jumps to any scene; here one Fool day is about three minutes.</p></div>
+<div class="embed"><iframe id="scr" src="screen/?embed" title="The Fool's Post screen, playable" loading="lazy"></iframe></div>
+<p class="embednote"><a href="screen/" target="_blank">Open the screen on its own page</a></p>
 
 <div class="sub"><h3>While you wait</h3><p>Two screen recordings of what can happen on the road.</p></div>
 <div class="two">
@@ -319,6 +322,7 @@ dtabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
 dmore.addEventListener('click',()=>{all=!all;drawDeck()});
 drawDeck();
 
+{const f=document.getElementById('scr');if(f)f.addEventListener('load',()=>{try{const d=f.contentDocument,fit=()=>{const h=Math.ceil(d.body.getBoundingClientRect().height);if(h>300)f.style.height=h+'px'};fit();new ResizeObserver(fit).observe(d.body);setTimeout(fit,1500)}catch(e){}})}
 const ZIP=[["Final · The Fool's Post · videos and pictorial", "Final-The-Fools-Post-videos-and-pictorial", "92 MB", ["The walkthrough of the machine, 1080p (2:57)", "Two screen recordings: the Fool's own trip and the Crow Bandit", "fools-post-pictorial.pdf: the six-page final pictorial"]], ["Final · The Fool's Post · photos", "Final-The-Fools-Post-photos", "83 MB", ["31 studio photos of the finished machine, 6000 px", "Stills of the machine in use and of the build"]], ["Midterm · ANIMARCANA", "Midterm-ANIMARCANA", "20 MB", ["animarcana-walkthrough.mp4 (3:58)", "how-you-interact: the nine key screens", "images: the same three cards read by four spirits"]], ["Midterm · Arcana Village", "Midterm-Arcana-Village", "76 MB", ["arcana-village-walkthrough.mp4 (7:32)", "how-you-interact: the twelve key screens", "images: the 22 spirits, the game logic, the midterm boards", "animation-loops: the Fool walking, the home, two spirit actions"]]];
 document.getElementById('zips').innerHTML=ZIP.map(z=>`<div class="file"><h3>${esc(z[0])}</h3><div class="size">${esc(z[1])}.zip · ${esc(z[2])}</div><ul>${z[3].map(l=>`<li>${esc(l)}</li>`).join('')}</ul><a class="btn main" style="margin-top:14px" href="zips/${z[1]}.zip" download>Download zip · ${esc(z[2])}</a></div>`).join('');
 {const ALL=[...ZIP.map(z=>z[1]),'ANIMARCANA-deck-Veil','ANIMARCANA-deck-Ash','ANIMARCANA-deck-Hearth'],b=document.getElementById('dall'),m=document.getElementById('dallmsg');
